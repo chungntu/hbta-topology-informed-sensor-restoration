@@ -1,0 +1,11 @@
+/data/
+outputs/
+.venv/
+__pycache__/
+*.py[cod]
+*.npz
+*.zip
+*.pdf
+*.png
+*.jpg
+config_local.json

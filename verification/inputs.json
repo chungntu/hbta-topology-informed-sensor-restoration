@@ -1,0 +1,12 @@
+{
+  "archive": "8ea0907086c4591fadf8791500a33dea242308b607fb12f74c4f55ad3828de31",
+  "files": {
+    "data/derived/hbta/edge_spectra_multicondition_10s.npz": "fc21e089bf3e6e12794720c51dc7f0e54b582dece743bc96a0346e55c84e1814",
+    "data/derived/hbta/hbta_teacher_edge_state.npz": "74d83fee0553ef09a89cbdbcbb7491e021f7fc06078579d333fc2f07f40e14fe",
+    "studies/topology_sensor_placement_hbta/outputs/expanded_criticality/pairwise_parts/pairwise_part1.json": "7232cbdf22e1deb235b11cc2de5d57ff0dde656d16ad10afbbfdd71ff9e0060c",
+    "studies/topology_sensor_placement_hbta/outputs/expanded_criticality/pairwise_parts/pairwise_part2.json": "11996769aefd3cf624ff9220a6f651567883e4a3bc0eb953ede323e54501f60c",
+    "studies/topology_sensor_placement_hbta/outputs/expanded_criticality/pairwise_parts/pairwise_part3.json": "76a4922f4dde5c3099bc8b4f1e6a1e3975188453e3e74899b0f52ba8771178f2",
+    "studies/topology_sensor_placement_hbta/outputs/expanded_criticality/pairwise_parts/pairwise_part4.json": "40343cebfd066c461f5cbf7058ed8079fca55dff172997939915a5976db3253f",
+    "studies/topology_sensor_placement_hbta/outputs/expanded_criticality/single_quarantine_state_metrics.csv": "91a24316c336ecdf3e5448423088b3c3f477bdf03c925caf011badd0ab6db13c"
+  }
+}
